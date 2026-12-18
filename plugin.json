@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "design-factory",
+  "version": "0.1.0",
+  "description": "Governed design workflows with role based skill selection, budgets, and review.",
+  "author": {"name": "raihankhan", "url": "https://github.com/raihankhan"},
+  "repository": "https://github.com/raihankhan/design-factory",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Design Factory",
+        "shortDescription": "Governed design workflows with role based skill selection.",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "defaultPrompt": ["Design a responsive billing dashboard.", "Review the homepage design."]
+      }
+    }
+  }
+}

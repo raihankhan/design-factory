@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "policy": {
+    "default_max_skills_per_task": 2,
+    "max_specialist_skills": 1,
+    "require_approval_for_unregistered_skills": true,
+    "prohibit_duplicate_capabilities": true,
+    "reuse_artifacts_between_agents": true,
+    "default_token_budget": 8000,
+    "max_token_budget": 12000
+  },
+  "roles": {
+    "design-director": {
+      "description": "Scope, delegation, quality bar, and decision gates.",
+      "allowed": [],
+      "defaults": {},
+      "max_skills": 0,
+      "token_budget": 3000,
+      "max_token_budget": 3000,
+      "expected_output": {
+        "format": "json",
+        "artifact": "brief-and-delegation.json"
+      }
+    },
+    "product-ux-designer": {
+      "description": "Requirements, user journeys, information architecture, and UX specification.",
+      "allowed": [
+        "information-architecture",
+        "apple-design-skill"
+      ],
+      "defaults": {
+        "product-ux": "information-architecture"
+      },
+      "max_skills": 2,
+      "token_budget": 8000,
+      "max_token_budget": 10000,
+      "expected_output": {
+        "format": "markdown",
+        "artifact": "ux-spec.md"
+      }
+    },
+    "creative-designer": {
+      "description": "Art direction, visual principles, and screen composition.",
+      "allowed": [
+        "design-taste-frontend",
+        "hallmark",
+        "apple-design-skill"
+      ],
+      "defaults": {
+        "visual-direction": "design-taste-frontend"
+      },
+      "max_skills": 2,
+      "token_budget": 8000,
+      "max_token_budget": 10000,
+      "expected_output": {
+        "format": "markdown",
+        "artifact": "visual-direction.md"
+      }
+    },
+    "design-systems-engineer": {
+      "description": "Tokens, component contracts, and design-system consistency.",
+      "allowed": [
+        "impeccable"
+      ],
+      "defaults": {
+        "design-system-refinement": "impeccable"
+      },
+      "max_skills": 1,
+      "token_budget": 6000,
+      "max_token_budget": 8000,
+      "expected_output": {
+        "format": "markdown",
+        "artifact": "design-system.md"
+      }
+    },
+    "design-engineer": {
+      "description": "Frontend implementation and interaction behavior.",
+      "allowed": [
+        "frontend-design",
+        "impeccable",
+        "scroll-craft"
+      ],
+      "defaults": {
+        "frontend-implementation": "frontend-design"
+      },
+      "max_skills": 2,
+      "token_budget": 10000,
+      "max_token_budget": 12000,
+      "expected_output": {
+        "format": "patch",
+        "artifact": "implementation"
+      }
+    },
+    "design-qa": {
+      "description": "Independent design critique, accessibility review, and acceptance evidence.",
+      "allowed": [
+        "hallmark",
+        "apple-design-skill"
+      ],
+      "defaults": {
+        "visual-review": "hallmark"
+      },
+      "max_skills": 2,
+      "token_budget": 6000,
+      "max_token_budget": 8000,
+      "expected_output": {
+        "format": "markdown",
+        "artifact": "qa-report.md"
+      }
+    }
+  }
+}

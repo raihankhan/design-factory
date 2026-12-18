@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "New product design",
+  "description": "Lean product design and implementation flow with a human approval gate after visual direction.",
+  "stages": [
+    {
+      "id": "ux",
+      "role": "product-ux-designer",
+      "title": "Define the user experience",
+      "description": "Turn the brief into user needs, primary journeys, information architecture, states, and acceptance criteria.",
+      "capabilities": ["product-ux"],
+      "depends_on": [],
+      "output_artifact": "artifacts/ux-spec.md"
+    },
+    {
+      "id": "direction",
+      "role": "creative-designer",
+      "title": "Set visual direction",
+      "description": "Propose one coherent, distinctive visual direction grounded in the brief and UX specification.",
+      "capabilities": ["visual-direction"],
+      "depends_on": ["ux"],
+      "output_artifact": "artifacts/visual-direction.md",
+      "approval_required": true
+    },
+    {
+      "id": "system",
+      "role": "design-systems-engineer",
+      "title": "Define the design system",
+      "description": "Specify design tokens and reusable components aligned to the approved UX and visual direction.",
+      "capabilities": ["design-system-refinement"],
+      "depends_on": ["ux", "direction"],
+      "output_artifact": "artifacts/design-system.md"
+    },
+    {
+      "id": "implementation",
+      "role": "design-engineer",
+      "title": "Implement the interface",
+      "description": "Implement the approved interface in the target repository, following the design system and acceptance criteria.",
+      "capabilities": ["frontend-implementation"],
+      "depends_on": ["ux", "direction", "system"],
+      "output_artifact": "artifacts/implementation"
+    },
+    {
+      "id": "qa",
+      "role": "design-qa",
+      "title": "Review the rendered result",
+      "description": "Review the implementation against the brief, UX, visual direction, responsiveness, accessibility, and supplied evidence. Record actionable findings.",
+      "capabilities": ["visual-review"],
+      "depends_on": ["ux", "direction", "system", "implementation"],
+      "output_artifact": "artifacts/qa-report.md"
+    }
+  ]
+}

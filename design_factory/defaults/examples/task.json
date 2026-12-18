@@ -1,0 +1,10 @@
+{
+  "id": "billing-dashboard-refresh",
+  "title": "Refresh the billing dashboard",
+  "description": "Improve the billing overview for finance admins. Keep invoices and payment methods easy to find. Deliver responsive UI and document key states.",
+  "role": "creative-designer",
+  "capabilities": ["visual-direction"],
+  "context": {"product": "B2B SaaS billing", "platform": "responsive web", "audience": "finance administrators"},
+  "artifacts": [],
+  "approval_grants": []
+}

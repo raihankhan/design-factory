@@ -1,0 +1,26 @@
+{
+  "name": "design-factory",
+  "owner": {
+    "name": "raihankhan",
+    "url": "https://github.com/raihankhan"
+  },
+  "metadata": {
+    "description": "Governed design workflows with role based skill selection, budgets, and review."
+  },
+  "plugins": [
+    {
+      "name": "design-factory",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Governed design workflows with role based skill selection, budgets, and review.",
+      "category": "development",
+      "keywords": [
+        "design",
+        "frontend",
+        "ux",
+        "workflow",
+        "skills"
+      ]
+    }
+  ]
+}

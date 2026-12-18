@@ -1,0 +1,496 @@
+{
+  "schema_version": 1,
+  "skills": [
+    {
+      "id": "design-taste-frontend",
+      "name": "Taste Skill",
+      "description": "Art direction and deliberate visual design for interfaces.",
+      "capability": "visual-direction",
+      "source": "oss-skill",
+      "repository": "https://github.com/Leonxlnx/taste-skill",
+      "license": "MIT",
+      "version": "untracked",
+      "status": "active",
+      "instruction_path": null,
+      "context_tokens": 2200,
+      "benchmark": {},
+      "tags": [
+        "primary"
+      ]
+    },
+    {
+      "id": "hallmark",
+      "name": "Hallmark",
+      "description": "Interface design critique, visual audit, and redesign guidance.",
+      "capability": "visual-review",
+      "source": "oss-skill",
+      "repository": "https://github.com/Nutlope/hallmark",
+      "license": "MIT",
+      "version": "untracked",
+      "status": "active",
+      "instruction_path": null,
+      "context_tokens": 1800,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "impeccable",
+      "name": "Impeccable",
+      "description": "Frontend design refinement vocabulary and focused polish guidance.",
+      "capability": "design-system-refinement",
+      "source": "oss-skill",
+      "repository": "https://github.com/pbakaus/impeccable",
+      "license": "Apache-2.0",
+      "version": "untracked",
+      "status": "active",
+      "install_commands": {
+        "claude-code": "npx impeccable install",
+        "codex": "npx impeccable install"
+      },
+      "instruction_path": null,
+      "context_tokens": 1700,
+      "benchmark": {},
+      "tags": [
+        "primary"
+      ]
+    },
+    {
+      "id": "information-architecture",
+      "name": "Information Architecture (Designer Skills)",
+      "description": "Design content structure, hierarchy, labels, and product navigation models.",
+      "capability": "product-ux",
+      "source": "oss-skill",
+      "repository": "https://github.com/Owl-Listener/designer-skills",
+      "license": "MIT",
+      "version": "untracked",
+      "status": "active",
+      "instruction_path": null,
+      "context_tokens": 2800,
+      "benchmark": {},
+      "tags": [
+        "primary"
+      ]
+    },
+    {
+      "id": "frontend-design",
+      "name": "Anthropic Frontend Design",
+      "description": "Frontend implementation guidance for distinctive, high-quality interfaces.",
+      "capability": "frontend-implementation",
+      "source": "oss-skill",
+      "repository": "https://github.com/anthropics/skills",
+      "license": "Apache-2.0",
+      "version": "untracked",
+      "status": "active",
+      "instruction_path": null,
+      "context_tokens": 2200,
+      "benchmark": {},
+      "tags": [
+        "primary"
+      ]
+    },
+    {
+      "id": "apple-design-skill",
+      "name": "Apple Design Skill",
+      "description": "Apple Human Interface Guidelines review for platform-appropriate experiences.",
+      "capability": "apple-platform-design",
+      "source": "oss-skill",
+      "repository": "https://github.com/dickwu/apple-design-skill",
+      "license": "MIT",
+      "version": "untracked",
+      "status": "active",
+      "instruction_path": null,
+      "context_tokens": 2400,
+      "benchmark": {},
+      "tags": [
+        "specialist",
+        "platform:apple"
+      ]
+    },
+    {
+      "id": "unslop",
+      "name": "Unslop",
+      "description": "Frontend refinement skill for auditing generic patterns, confusing actions, and hard-to-read states.",
+      "capability": "anti-slop-review",
+      "source": "skill",
+      "repository": "https://github.com/loveconnor/unslop",
+      "license": "CC-BY-4.0",
+      "version": "untracked",
+      "status": "candidate",
+      "instruction_path": null,
+      "context_tokens": 0,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ],
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-18",
+        "reviewed_ref": "main (not commit-pinned)",
+        "evidence": [
+          "https://github.com/loveconnor/unslop",
+          "https://github.com/loveconnor/unslop/blob/main/LICENSE",
+          "https://github.com/loveconnor/unslop/tree/main/skills/unslop"
+        ],
+        "notes": "Selected the frontend-refinement skill maintained by Connor Love. CC-BY-4.0 requires attribution; this is a content license and is not recorded as an OSI-approved software license."
+      }
+    },
+    {
+      "id": "scroll-experience",
+      "name": "Scroll Experience Skills",
+      "description": "Scroll-driven storytelling and motion guidance from the Vibeship skill bundle.",
+      "capability": "scroll-experience",
+      "source": "oss-skill",
+      "repository": "https://github.com/vibeforge1111/vibeship-spawner-skills",
+      "license": "Apache-2.0",
+      "version": "untracked",
+      "status": "candidate",
+      "instruction_path": null,
+      "context_tokens": 0,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ],
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-18",
+        "reviewed_ref": "main (not commit-pinned)",
+        "evidence": [
+          "https://github.com/vibeforge1111/vibeship-spawner-skills/blob/main/skills/maker/scroll-experience/SKILL.md",
+          "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-design-studio/skills/scroll-experience/SKILL.md"
+        ],
+        "notes": "The Scroll Experience SKILL.md is in the Vibeship skills bundle and declares vibeship-spawner-skills (Apache 2.0) as its source. Repository is a mirror; pin and retain upstream notices before installation."
+      }
+    },
+    {
+      "id": "emil-kowalski-skills",
+      "name": "Emil Kowalski Skills",
+      "description": "Frontend interaction, animation, and interface polish guidance.",
+      "capability": "motion-interaction",
+      "source": "oss-skill",
+      "repository": "https://github.com/emilkowalski/skills",
+      "license": "MIT",
+      "version": "untracked",
+      "status": "candidate",
+      "instruction_path": null,
+      "context_tokens": 0,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ],
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-18",
+        "reviewed_ref": "main (not commit-pinned)",
+        "evidence": [
+          "https://github.com/emilkowalski/skills",
+          "https://github.com/emilkowalski/skills/blob/main/LICENSE",
+          "https://github.com/emilkowalski/skills/tree/main/skills"
+        ],
+        "notes": "Official Emil Kowalski skills collection; repository root LICENSE covers the collection."
+      }
+    },
+    {
+      "id": "apple-hig-skills",
+      "name": "Apple HIG Skills",
+      "description": "Topic-based Apple platform design and Human Interface Guidelines guidance.",
+      "capability": "apple-platform-design",
+      "source": "candidate",
+      "repository": "https://github.com/carlosziegler/apple-hig-skills",
+      "license": "unknown",
+      "version": "untracked",
+      "status": "unverified",
+      "instruction_path": null,
+      "context_tokens": 0,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "swiftui-design-skill",
+      "name": "SwiftUI Design Skill",
+      "description": "Native SwiftUI interface design, layouts, animation, and review.",
+      "capability": "swiftui-design",
+      "source": "oss-skill",
+      "repository": "https://github.com/Wholiver/swiftui-design-skill",
+      "license": "MIT",
+      "version": "untracked",
+      "status": "candidate",
+      "instruction_path": null,
+      "context_tokens": 0,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ],
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-18",
+        "reviewed_ref": "main (not commit-pinned)",
+        "evidence": [
+          "https://github.com/Wholiver/swiftui-design-skill",
+          "https://github.com/Wholiver/swiftui-design-skill/blob/main/LICENSE",
+          "https://github.com/Wholiver/swiftui-design-skill/blob/main/SKILL.md"
+        ],
+        "notes": "Direct SwiftUI Design Skill source; repository identifies its license as MIT."
+      }
+    },
+    {
+      "id": "scroll-world",
+      "name": "Scroll World",
+      "description": "Scroll-driven cinematic web experience design and implementation.",
+      "capability": "scroll-experience",
+      "source": "candidate",
+      "repository": "https://github.com/attentiondotnet/scroll-world",
+      "license": "unknown",
+      "version": "untracked",
+      "status": "unverified",
+      "instruction_path": null,
+      "context_tokens": 0,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "scroll-3d-world",
+      "name": "Scroll 3D World",
+      "description": "Scroll-driven 3D web experience guidance.",
+      "capability": "scroll-3d-experience",
+      "source": "oss-skill",
+      "repository": "https://github.com/instax-dutta/scroll-3d-world",
+      "license": "MIT",
+      "version": "untracked",
+      "status": "candidate",
+      "instruction_path": null,
+      "context_tokens": 0,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ],
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-18",
+        "reviewed_ref": "main (not commit-pinned)",
+        "evidence": [
+          "https://github.com/instax-dutta/scroll-3d-world",
+          "https://github.com/instax-dutta/scroll-3d-world/blob/main/LICENSE",
+          "https://github.com/instax-dutta/scroll-3d-world/blob/main/SKILL.md"
+        ],
+        "notes": "Repository contains the named Scroll 3D World skill and an MIT license."
+      }
+    },
+    {
+      "id": "scroll-craft",
+      "name": "Scroll Craft",
+      "description": "Scroll-driven web design and storytelling guidance.",
+      "capability": "scroll-design",
+      "source": "oss-skill",
+      "repository": "https://github.com/nateherkai/scroll-craft",
+      "license": "MIT",
+      "version": "75d81f74e83692add18cd7a8a8e078b8a887a579",
+      "status": "active",
+      "instruction_path": null,
+      "context_tokens": 7000,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ],
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-18",
+        "reviewed_ref": "75d81f74e83692add18cd7a8a8e078b8a887a579",
+        "evidence": [
+          "https://github.com/nateherkai/scroll-craft",
+          "https://github.com/nateherkai/scroll-craft/blob/main/LICENSE"
+        ],
+        "notes": "Installed repository-local Codex skill from the MIT-licensed upstream, with its references, scripts, engine and license."
+      }
+    },
+    {
+      "id": "gsap-skills",
+      "name": "GSAP Skills",
+      "description": "GSAP animation and interaction guidance; skill packaging and license need review.",
+      "capability": "gsap-motion",
+      "source": "candidate",
+      "repository": "https://github.com/greensock/GSAP",
+      "license": "unknown",
+      "version": "untracked",
+      "status": "unverified",
+      "instruction_path": null,
+      "context_tokens": 0,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "make-interfaces-feel-better",
+      "name": "Make Interfaces Feel Better",
+      "description": "Interaction polish guidance from the referenced UI motion skills collection.",
+      "capability": "interaction-polish",
+      "source": "candidate",
+      "repository": "https://github.com/romanticamaj/awesome-ui-motion-skills",
+      "license": "unknown",
+      "version": "untracked",
+      "status": "unverified",
+      "instruction_path": null,
+      "context_tokens": 0,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "motion-design-skill",
+      "name": "Motion Design Skill",
+      "description": "Product motion design guidance for interaction animation, prototypes, and motion graphics.",
+      "capability": "motion-design",
+      "source": "oss-skill",
+      "repository": "https://github.com/theatlasteam/motion-design-skill",
+      "license": "MIT",
+      "version": "untracked",
+      "status": "candidate",
+      "instruction_path": null,
+      "context_tokens": 0,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ],
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-18",
+        "reviewed_ref": "main (not commit-pinned)",
+        "evidence": [
+          "https://github.com/theatlasteam/motion-design-skill",
+          "https://github.com/theatlasteam/motion-design-skill/blob/main/LICENSE",
+          "https://github.com/theatlasteam/motion-design-skill/blob/main/SKILL.md"
+        ],
+        "notes": "Direct product motion-design skill source; not the awesome-ui-motion-skills curator list."
+      }
+    },
+    {
+      "id": "jakub-krehel-skills",
+      "name": "Jakub Krehel Skills",
+      "description": "Interface animation and accessibility skills from the referenced collection.",
+      "capability": "motion-accessibility",
+      "source": "candidate",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "license": "unknown",
+      "version": "untracked",
+      "status": "unverified",
+      "instruction_path": null,
+      "context_tokens": 0,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "threejs-skills",
+      "name": "Three.js Skills",
+      "description": "Three.js and 3D web experience guidance for Claude Code, Codex, and other agents.",
+      "capability": "threejs-experience",
+      "source": "oss-skill",
+      "repository": "https://github.com/wolffe/three.js-skills",
+      "license": "MIT",
+      "version": "untracked",
+      "status": "candidate",
+      "instruction_path": null,
+      "context_tokens": 0,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ],
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-18",
+        "reviewed_ref": "main (not commit-pinned)",
+        "evidence": [
+          "https://github.com/wolffe/three.js-skills",
+          "https://github.com/wolffe/three.js-skills/blob/main/LICENSE"
+        ],
+        "notes": "Selected the cross-agent Three.js skill collection that documents Claude Code and Codex support; multiple unrelated projects use similar names."
+      }
+    },
+    {
+      "id": "appllama-skills",
+      "name": "AppLlama Skills",
+      "description": "Mobile application design skills; upstream identity needs review.",
+      "capability": "mobile-app-design",
+      "source": "candidate",
+      "repository": "",
+      "license": "unknown",
+      "version": "untracked",
+      "status": "unverified",
+      "instruction_path": null,
+      "context_tokens": 0,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "name": "UI/UX Pro Max",
+      "description": "Searchable UI/UX design intelligence for styles, palettes, typography, and implementation guidance.",
+      "capability": "ui-ux-intelligence",
+      "source": "oss-skill",
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "license": "MIT",
+      "version": "untracked",
+      "status": "candidate",
+      "instruction_path": null,
+      "context_tokens": 0,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ],
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-18",
+        "reviewed_ref": "main (not commit-pinned)",
+        "evidence": [
+          "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/LICENSE"
+        ],
+        "notes": "Official UI UX Pro Max repository identifies the basic repository as MIT licensed."
+      }
+    },
+    {
+      "id": "huashu-design",
+      "name": "Huashu Design",
+      "description": "Multi-format AI design skill collection; referenced upstream requires review.",
+      "capability": "multimodal-design",
+      "source": "candidate",
+      "repository": "https://github.com/alchaincyf/huashu-design",
+      "license": "unknown",
+      "version": "untracked",
+      "status": "unverified",
+      "instruction_path": null,
+      "context_tokens": 0,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ]
+    },
+    {
+      "id": "xias",
+      "name": "UX/UI Agent Skills (XIAS)",
+      "description": "Candidate design-system, accessibility, and quality-gate skills.",
+      "capability": "design-quality-gates",
+      "source": "candidate",
+      "repository": "https://github.com/plugin87/ux-ui-agent-skills",
+      "license": "unknown",
+      "version": "untracked",
+      "status": "unverified",
+      "instruction_path": null,
+      "context_tokens": 0,
+      "benchmark": {},
+      "tags": [
+        "specialist"
+      ]
+    }
+  ]
+}
